@@ -1,15 +1,7 @@
-﻿namespace p
-{
-    public class Shape
-    {
+﻿using Subklasser;
 
-
-        private int height;
-        private int width;
-        public Shape(int height, int width)
-        {
-            this.height = height;
-            this.width = width;
-        }
-    }
-}
+Console.WriteLine("Skriv höjden");
+double h = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Skriv breden");
+double b = Convert.ToDouble(Console.ReadLine());
+Triangel t = new Triangel(h, b);

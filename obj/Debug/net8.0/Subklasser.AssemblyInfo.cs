@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Subklasser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e73ba3e74c452550f054159abdbf5c4eb14d9f62")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43f5d8a0539e6a49d1bfea6c7c92bc9542fb4d91")]
 [assembly: System.Reflection.AssemblyProductAttribute("Subklasser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Subklasser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

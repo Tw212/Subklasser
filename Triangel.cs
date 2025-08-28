@@ -8,9 +8,15 @@ namespace Subklasser
 {
     public class Triangel : Shape
     {
-        public Triangel(int height, int width): base(height, width)
+        public Triangel(double height, double width) : base(height, width)
         {
+            this.height = height;
+            this.width = width;
+        }
 
+        public Area()
+        {
+            
         }
     }
 }
