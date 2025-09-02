@@ -14,9 +14,13 @@ namespace Subklasser
             this.width = width;
         }
 
-        public Area()
+        public override double Area()
         {
-            
+            return height * width / 2;
+        }
+        public override double Omkrets()
+        {
+            return height * width / 2;
         }
     }
 }

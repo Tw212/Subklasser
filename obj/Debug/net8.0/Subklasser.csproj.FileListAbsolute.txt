@@ -1,0 +1,15 @@
+C:\Github\Subklasser\bin\Debug\net8.0\Subklasser.exe
+C:\Github\Subklasser\bin\Debug\net8.0\Subklasser.deps.json
+C:\Github\Subklasser\bin\Debug\net8.0\Subklasser.runtimeconfig.json
+C:\Github\Subklasser\bin\Debug\net8.0\Subklasser.dll
+C:\Github\Subklasser\bin\Debug\net8.0\Subklasser.pdb
+C:\Github\Subklasser\obj\Debug\net8.0\Subklasser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Github\Subklasser\obj\Debug\net8.0\Subklasser.AssemblyInfoInputs.cache
+C:\Github\Subklasser\obj\Debug\net8.0\Subklasser.AssemblyInfo.cs
+C:\Github\Subklasser\obj\Debug\net8.0\Subklasser.csproj.CoreCompileInputs.cache
+C:\Github\Subklasser\obj\Debug\net8.0\Subklasser.sourcelink.json
+C:\Github\Subklasser\obj\Debug\net8.0\Subklasser.dll
+C:\Github\Subklasser\obj\Debug\net8.0\refint\Subklasser.dll
+C:\Github\Subklasser\obj\Debug\net8.0\Subklasser.pdb
+C:\Github\Subklasser\obj\Debug\net8.0\Subklasser.genruntimeconfig.cache
+C:\Github\Subklasser\obj\Debug\net8.0\ref\Subklasser.dll

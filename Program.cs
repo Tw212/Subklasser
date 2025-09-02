@@ -1,7 +1,14 @@
-﻿using Subklasser;
+﻿using System.Globalization;
+using Subklasser;
+using p;
+
+Shape S = new Shape(0, 0);
 
 Console.WriteLine("Skriv höjden");
-double h = Convert.ToDouble(Console.ReadLine());
+double height = Convert.ToDouble(Console.ReadLine());
 Console.WriteLine("Skriv breden");
-double b = Convert.ToDouble(Console.ReadLine());
-Triangel t = new Triangel(h, b);
+double width = Convert.ToDouble(Console.ReadLine());
+
+S = new Triangel(width, height);
+
+Console.WriteLine(value: "omkrets: " + S.Omkrets());
