@@ -2,25 +2,29 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using p;
+
 
 namespace Subklasser
-{
-    public class Triangel : Shape
+{   
+    public class Triangel : IShape
     {
-        public Triangel(double height, double width) : base(height, width)
+        private double height;
+        private double width;
+        public Triangel(double height, double width)
         {
             this.height = height;
             this.width = width;
         }
 
-        public override double Area()
+        public double Area()
         {
             return height * width / 2;
         }
-        public override double Omkrets()
+        public double Omkrets()
         {
-            return height * width / 2;
+            double hypotenusa = Math.Sqrt((width * width) + (height * height));
+            return height + width + (int)hypotenusa;
         }
+
     }
 }
